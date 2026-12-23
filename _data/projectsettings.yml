@@ -22,7 +22,7 @@ project_status:
     fg-color: white
   stable:
     title: Stabil
-    description: Das Projekt ist stabil und funktioniert gut.
+    description: Das Projekt ist stabil und enthält alle wichtigen Funktionen.
     bg-color: "#008a00"
     fg-color: white
   beta:
@@ -36,8 +36,8 @@ project_status:
     bg-color: "#fcda00"
     fg-color: black
   dev:
-    title: In Entwicklung
-    description: Das Projekt ist noch in der Entwicklungsphase und ist noch nicht brauchbar.
+    title: Frühe Entwicklung
+    description: Das Projekt ist noch in der frühen Entwicklungsphase und ist noch nicht brauchbar.
     bg-color: "#fca400"
     fg-color: black
   outdated:

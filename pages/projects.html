@@ -45,7 +45,7 @@ scripts:
     </div>
 
     <div class="form-group">
-        <label for="filter-status-project">Projektstatus:</label>
+        <label for="filter-status-project">Reifegrad:</label>
         <select id="filter-status-project" onchange="applyFilters();">
             <option value="all" data-status-dev="all">Alle</option>
             {% for status in site.data.projectsettings.project_status %}
