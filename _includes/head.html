@@ -46,6 +46,9 @@
 {% for stylesheet in page.stylesheets %}
 <link rel="stylesheet" href="{{ stylesheet | relative_url }}">
 {% endfor %}
+{% for stylesheet in layout.stylesheets %}
+<link rel="stylesheet" href="{{ stylesheet | relative_url }}">
+{% endfor %}
 
 <!-- Scripts -->
 <script src="{{ "/assets/js/main.js" | relative_url }}"></script>
