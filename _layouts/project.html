@@ -1,0 +1,70 @@
+---
+layout: default
+stylesheets:
+- /assets/css/pages/projects.css
+---
+
+{% assign project = site.data.projects[page.project_id] %}
+
+{% if project %}
+<article id="project-detail"
+         data-status-dev="{{ project.status_dev }}"
+         data-status-project="{{ project.status_project }}">
+    <h3>Projekt: {{ project.title }}</h3>
+
+    {% if project.categories %}
+        <p class="categories">
+            {% for cat in project.categories %}
+                <span><a href="{{ '/projects/category/' | append: cat | append: '/' | relative_url }}">{{ site.data.projectsettings.categories[cat].title }}</a></span>
+            {% endfor %}
+        </p>
+    {% endif %}
+
+    {% if project.subtitle %}
+        <p class="subtitle">{{ project.subtitle }}</p>
+    {% endif %}
+
+    <div class="badges">
+        {% if project.githuburl %}
+            <a class="pill link" href="{{ project.githuburl }}" target="_blank"
+               aria-label="{{ project.title }} auf GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+        {% endif %}
+        {% if project.url %}
+            <a class="pill link" href="{{ project.url }}" target="_blank"
+               aria-label="Webseite von {{ project.title }}"><i class="fa-solid fa-link"></i> Webseite</a>
+        {% endif %}
+
+        {% if project.status_project %}
+            {% assign status_project = site.data.projectsettings.project_status[project.status_project] %}
+            <abbr class="pill status status-project"
+                  title="Reifegrad: {{ status_project.description }}">{{ status_project.title }}</abbr>
+        {% endif %}
+        {% if project.status_dev %}
+            {% assign status_dev = site.data.projectsettings.dev_status[project.status_dev] %}
+            <abbr class="pill status status-dev"
+                  title="Entwicklungssstand: {{ status_dev.description }}">{{ status_dev.title }}</abbr>
+        {% endif %}
+    </div>
+
+    {% if project.img %}
+        <div class="img-container">
+            <img src="{{ project.img }}" alt="Bild zu Projekt {{ project.title }}"/>
+        </div>
+    {% endif %}
+
+    {% if project.description %}
+        <p class="description">{{ project.description }}</p>
+    {% endif %}
+
+    {% assign trimmed_content = content | strip %}
+    {% if trimmed_content != '' %}
+        <div class="project-content">
+            {{ content }}
+        </div>
+    {% endif %}
+</article>
+{% else %}
+{{ content }}
+{% endif %}
+
+<a class="btn primary" href="{{ "/projects/" | relative_url }}">Zu allen Projekten</a>
