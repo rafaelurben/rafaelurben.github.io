@@ -1,6 +1,7 @@
 django-teamized:
   title: django-teamized
   subtitle: Ein Tool für Zeitmanagement, Projektplanung & Vereinsverwaltung
+  page: /projects/teamized/
   githuburl: https://github.com/rafaelurben/django-teamized
   url: https://teamized.ch
   status_project: stable
@@ -10,12 +11,32 @@ django-teamized:
 django-kmuhelper:
   title: django-kmuhelper
   subtitle: Eine Bestellungsverwaltungs-Webapp mit QR-Rechnungen für Schweizer KMU
+  page: /projects/kmuhelper/
   githuburl: https://github.com/rafaelurben/django-kmuhelper
   url: https://www.rafaelurben.ch/kmuhelper/
   status_project: stable
   status_dev: active
   categories:
     - web
+sheetmusic-learner:
+  title: sheetmusic-learner
+  subtitle: Eine Webapp zum Lernen von und Üben mit Noten
+  page: /projects/sheetmusic-learner/
+  githuburl: https://github.com/rafaelurben/sheetmusic-learner
+  url: https://noten-lernen.ch
+  status_project: stable
+  status_dev: active
+  categories:
+    - web
+schlagzaehler:
+  title: Schlagzähler (Raspberry Pi Pico)
+  subtitle: Ein Schlagzähler für Übungs-Böckli
+  page: /projects/schlagzaehler/
+  githuburl: https://github.com/rafaelurben/raspberry-pi-pico-schlagzaehler
+  status_project: beta
+  status_dev: active
+  categories:
+    - tools
 django-discordbot:
   title: django-discordbot
   subtitle: Ein Discordbot in Verbingung mit Django
