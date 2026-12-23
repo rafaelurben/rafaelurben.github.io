@@ -24,6 +24,7 @@ exclude:
   - README.md
   - LICENSE
   - CNAME
+  - docker-compose.yml
   - .sass-cache/
   - .jekyll-cache/
   - gemfiles/
